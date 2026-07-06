@@ -86,7 +86,7 @@ export function Hero() {
             <div className="relative animate-float overflow-hidden rounded-full border-4 border-card shadow-2xl">
               <img
                 src="/myphoto.jpg"
-                alt="Shristi Dhungi Dhungel - Web Developer"
+                alt="Shristi Dhungel - Web Developer"
                 width={400}
                 height={400}
                 className="h-72 w-72 object-cover sm:h-80 sm:w-80 lg:h-96 lg:w-96"

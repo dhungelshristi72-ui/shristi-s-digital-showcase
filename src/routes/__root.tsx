@@ -77,14 +77,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Shristi Dhungel | Web Developer" },
+      { name: "description", content: "Portfolio of Shristi Dhungel, a web developer building simple, modern, and user-friendly web applications." },
+      { name: "author", content: "Shristi Dhungel" },
+      { property: "og:title", content: "Shristi Dhungel | Web Developer" },
+      { property: "og:description", content: "Portfolio of Shristi Dhungel, a web developer building simple, modern, and user-friendly web applications." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:site", content: "@shristidhungel" },
     ],
     links: [
       {

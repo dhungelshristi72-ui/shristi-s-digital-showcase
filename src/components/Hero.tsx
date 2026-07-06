@@ -82,11 +82,11 @@ export function Hero() {
         {/* Photo */}
         <div className="order-1 flex justify-center lg:order-2">
           <div className="animate-slide-in-right opacity-0-start relative">
-            <div className="absolute inset-0 -rotate-3 rounded-3xl bg-gradient-to-br from-primary/20 via-teal/20 to-coral/20" />
-            <div className="relative animate-float overflow-hidden rounded-3xl border-4 border-card shadow-2xl">
+            <div className="absolute inset-0 -z-10 rounded-full bg-gradient-to-br from-primary/20 via-teal/20 to-coral/20 blur-md" />
+            <div className="relative animate-float overflow-hidden rounded-full border-4 border-card shadow-2xl">
               <img
                 src="/myphoto.jpg"
-                alt="Shristi Dhungel - Web Developer"
+                alt="Shristi Dhungi Dhungel - Web Developer"
                 width={400}
                 height={400}
                 className="h-72 w-72 object-cover sm:h-80 sm:w-80 lg:h-96 lg:w-96"

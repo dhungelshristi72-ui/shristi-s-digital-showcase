@@ -16,11 +16,9 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Shristi Dhungel | Web Developer" },
       { property: "og:description", content: "Portfolio of Shristi Dhungel, a web developer building simple, modern, and user-friendly web applications." },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "/myphoto.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Shristi Dhungel | Web Developer" },
       { name: "twitter:description", content: "Portfolio of Shristi Dhungel, a web developer building simple, modern, and user-friendly web applications." },
-      { name: "twitter:image", content: "/myphoto.jpg" },
     ],
   }),
 });

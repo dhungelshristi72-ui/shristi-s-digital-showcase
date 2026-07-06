@@ -90,7 +90,7 @@ export function Hero() {
                 width={400}
                 height={400}
                 className="h-72 w-72 object-cover sm:h-80 sm:w-80 lg:h-96 lg:w-96"
-                priority="true"
+                loading="eager"
               />
             </div>
           </div>

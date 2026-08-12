@@ -57,7 +57,7 @@ export function Hero() {
 
           <div className="animate-fade-in-up animate-delay-500 opacity-0-start mt-8 flex items-center gap-4">
             <a
-              href="https://github.com"
+              href="https://github.com/dhungelshristi72-ui"
               target="_blank"
               rel="noopener noreferrer"
               className="focus-ring inline-flex items-center gap-2 rounded-full bg-muted px-4 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-muted/80 hover:text-foreground"
@@ -67,7 +67,7 @@ export function Hero() {
               GitHub
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/shristi-dhungel-0202833a4/"
               target="_blank"
               rel="noopener noreferrer"
               className="focus-ring inline-flex items-center gap-2 rounded-full bg-muted px-4 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-muted/80 hover:text-foreground"

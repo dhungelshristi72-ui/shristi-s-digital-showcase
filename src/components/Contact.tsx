@@ -141,12 +141,12 @@ export function Contact() {
               <div>
                 <h3 className="text-lg font-semibold text-foreground">GitHub</h3>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/dhungelshristi72-ui"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 >
-                  github.com/shristidhungel
+                  github.com/dhungelshristi72-ui
                 </a>
               </div>
             </div>
@@ -158,12 +158,12 @@ export function Contact() {
               <div>
                 <h3 className="text-lg font-semibold text-foreground">LinkedIn</h3>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/shristi-dhungel-0202833a4/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 >
-                  linkedin.com/in/shristidhungel
+                  linkedin.com/in/shristi-dhungel-0202833a4/
                 </a>
               </div>
             </div>

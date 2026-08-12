@@ -51,7 +51,11 @@ export function Contact() {
                 </p>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form
+  action="https://formspree.io/f/xgawyvqn"
+  method="POST"
+  className="space-y-5"
+>
                 <div>
                   <label
                     htmlFor="name"

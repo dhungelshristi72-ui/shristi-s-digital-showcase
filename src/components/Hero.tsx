@@ -85,7 +85,7 @@ export function Hero() {
             <div className="absolute inset-0 -z-10 rounded-full bg-gradient-to-br from-primary/20 via-teal/20 to-coral/20 blur-md" />
             <div className="relative animate-float overflow-hidden rounded-full border-4 border-card shadow-2xl">
               <img
-                src="/myphoto.jpg"
+                src="/shristi.png"
                 alt="Shristi Dhungel - Web Developer"
                 width={400}
                 height={400}

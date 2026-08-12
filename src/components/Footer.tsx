@@ -11,7 +11,7 @@ export function Footer() {
             © {currentYear} Shristi Dhungel. All rights reserved.
           </p>
           <p className="flex items-center gap-1 text-sm text-muted-foreground">
-            Built with <Heart className="h-4 w-4 fill-coral text-coral" /> using React
+            Built with me using React
           </p>
         </div>
       </div>

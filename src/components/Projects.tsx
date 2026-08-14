@@ -28,7 +28,7 @@ const projects = [
       "A responsive weather app that displays current conditions using a public API and clean UI cards.",
     tags: ["API", "JavaScript", "UI Design"],
     github: "#",
-    demo: "#",
+    demo: "file:///C:/Users/dhung/OneDrive/Desktop/Age%20Calculator_files/AgeCalculator.html",
     color: "from-coral/20 to-coral/5",
   },
   {
